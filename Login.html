@@ -1,92 +1,175 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Entrar | MegaStore</title>
+      <meta
+         name="description"
+         content="Entrar ou criar conta na MegaStore. Página ilustrativa: nenhum dado é salvo."
+      />
+      <meta name="theme-color" content="#1747c9" />
+      <link
+         rel="icon"
+         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx=%274%27 fill=%27%231747c9%27/%3E%3Ccircle cx='9' cy='16' r='3' fill='white'/%3E%3C/svg%3E"
+      />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link
+         href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap"
+         rel="stylesheet"
+      />
+      <link rel="stylesheet" href="css/style.css" />
+   </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <title>Login</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.0/css/bootstrap.min.css" />
-  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v2.1.9/css/unicons.css" />
-  <link rel="stylesheet" href="./css/Login.css" />
-</head>
+   <body data-page="login">
+      <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+      <div id="site-header"></div>
 
-<body>
-  <div class="section">
-    <div class="container">
-      <div class="row full-height justify-content-center">
-        <div class="col-12 text-center align-self-center py-5">
-          <div class="section pb-5 pt-5 pt-sm-2 text-center">
-            <h6 class="mb-0 pb-3">
-              <span>Iniciar sessão</span><span>Criar Conta</span>
-            </h6>
-            <input class="checkbox" type="checkbox" id="reg-log" name="reg-log" />
-            <label for="reg-log"></label>
-            <div class="card-3d-wrap mx-auto">
-              <div class="card-3d-wrapper">
-                <div class="card-front" id="login-form">
-                  <div class="center-wrap">
-                    <div class="section text-center">
-                      <h4 class="mb-4 pb-3">
-                        Iniciar
-                        sessão
-                      </h4>
-                      <div class="form-group">
-                        <input type="email" name="logemail" class="form-style" placeholder="Seu Email" id="logemail"
-                          autocomplete="off" />
-                        <i class="input-icon uil uil-at"></i>
-                      </div>
-                      <div class="form-group mt-2">
-                        <input type="password" name="logpass" class="form-style" placeholder="Sua Senha" id="logpass"
-                          autocomplete="off" />
-                        <i class="input-icon uil uil-lock-alt"></i>
-                      </div>
-                      <button class="btn mt-4" id="login-btn">
-                        Enviar
-                      </button>
-                      <p class="mb-0 mt-4 text-center">
-                        <a href="#0" class="link">Esqueceu
-                          sua
-                          senha?</a>
-                      </p>
-                    </div>
+      <main id="conteudo">
+         <div class="wrap">
+            <div class="auth">
+               <div class="auth-side">
+                  <h1>Sua conta MegaStore</h1>
+                  <p>
+                     Acompanhe pedidos e salve seus produtos favoritos. Nesta
+                     versão ilustrativa, nenhuma conta é criada de verdade.
+                  </p>
+               </div>
+
+               <div class="auth-main">
+                  <div
+                     class="tabs"
+                     role="tablist"
+                     aria-label="Entrar ou criar conta"
+                  >
+                     <button
+                        class="tab"
+                        type="button"
+                        role="tab"
+                        id="tab-login"
+                        aria-selected="true"
+                        aria-controls="panel-login"
+                     >
+                        Entrar
+                     </button>
+                     <button
+                        class="tab"
+                        type="button"
+                        role="tab"
+                        id="tab-register"
+                        aria-selected="false"
+                        aria-controls="panel-register"
+                        tabindex="-1"
+                     >
+                        Criar conta
+                     </button>
                   </div>
-                </div>
-                <div class="card-back" id="register-form">
-                  <div class="center-wrap">
-                    <div class="section text-center">
-                      <h4 class="mb-4 pb-3">
-                        Criar
-                        Conta
-                      </h4>
-                      <div class="form-group">
-                        <input type="text" name="regname" class="form-style" placeholder="Seu Nome Completo"
-                          id="regname" autocomplete="off" />
-                        <i class="input-icon uil uil-user"></i>
-                      </div>
-                      <div class="form-group mt-2">
-                        <input type="email" name="regemail" class="form-style" placeholder="Seu Email" id="regemail"
-                          autocomplete="off" />
-                        <i class="input-icon uil uil-at"></i>
-                      </div>
-                      <div class="form-group mt-2">
-                        <input type="password" name="regpass" class="form-style" placeholder="Sua Senha" id="regpass"
-                          autocomplete="off" />
-                        <i class="input-icon uil uil-lock-alt"></i>
-                      </div>
-                      <button class="btn mt-4" id="register-btn">
-                        Registrar
-                      </button>
-                    </div>
+
+                  <form
+                     id="panel-login"
+                     role="tabpanel"
+                     aria-labelledby="tab-login"
+                     novalidate
+                  >
+                     <div class="field">
+                        <label for="login-email">E-mail</label>
+                        <input
+                           id="login-email"
+                           name="email"
+                           type="email"
+                           autocomplete="email"
+                           inputmode="email"
+                        />
+                        <p
+                           class="field-error"
+                           id="login-email-error"
+                           hidden
+                        ></p>
+                     </div>
+                     <div class="field">
+                        <label for="login-pass">Senha</label>
+                        <input
+                           id="login-pass"
+                           name="password"
+                           type="password"
+                           autocomplete="current-password"
+                        />
+                        <p class="field-error" id="login-pass-error" hidden></p>
+                     </div>
+                     <button
+                        class="btn btn-primary btn-lg btn-block"
+                        type="submit"
+                     >
+                        Entrar
+                     </button>
+                  </form>
+
+                  <form
+                     id="panel-register"
+                     role="tabpanel"
+                     aria-labelledby="tab-register"
+                     novalidate
+                     hidden
+                  >
+                     <div class="field">
+                        <label for="reg-name">Nome completo</label>
+                        <input
+                           id="reg-name"
+                           name="name"
+                           type="text"
+                           autocomplete="name"
+                        />
+                        <p class="field-error" id="reg-name-error" hidden></p>
+                     </div>
+                     <div class="field">
+                        <label for="reg-email">E-mail</label>
+                        <input
+                           id="reg-email"
+                           name="email"
+                           type="email"
+                           autocomplete="email"
+                           inputmode="email"
+                        />
+                        <p class="field-error" id="reg-email-error" hidden></p>
+                     </div>
+                     <div class="field">
+                        <label for="reg-pass"
+                           >Senha (mínimo de 6 caracteres)</label
+                        >
+                        <input
+                           id="reg-pass"
+                           name="password"
+                           type="password"
+                           autocomplete="new-password"
+                        />
+                        <p class="field-error" id="reg-pass-error" hidden></p>
+                     </div>
+                     <button
+                        class="btn btn-primary btn-lg btn-block"
+                        type="submit"
+                     >
+                        Criar conta
+                     </button>
+                  </form>
+
+                  <div
+                     class="auth-result"
+                     id="auth-result"
+                     role="status"
+                     aria-live="polite"
+                     hidden
+                  >
+                     <strong>Site ilustrativo</strong>
+                     <span id="auth-result-text"></span>
                   </div>
-                </div>
-              </div>
+               </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+         </div>
+      </main>
 
-  <script src="./js/Login.js"></script>
-</body>
+      <div id="site-footer"></div>
 
+      <script type="module" src="js/pages/login.js"></script>
+   </body>
 </html>

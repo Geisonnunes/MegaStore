@@ -1,5 +1,15 @@
 {
-  "devDependencies": {
-    "prettier": "^3.7.4"
-  }
+   "name": "megastore",
+   "version": "2.0.0",
+   "private": true,
+   "description": "MegaStore: loja virtual ilustrativa em HTML, CSS e JavaScript.",
+   "scripts": {
+      "dev": "vite",
+      "format": "prettier --write .",
+      "format:check": "prettier --check ."
+   },
+   "devDependencies": {
+      "prettier": "^3.7.4",
+      "vite": "^8.4.6"
+   }
 }
